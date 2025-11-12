@@ -1,3 +1,5 @@
+# app/models/auth/user.py
+
 from sqlalchemy import Column, Integer, String, Boolean, DateTime, Enum
 from sqlalchemy.orm import relationship
 from datetime import datetime
