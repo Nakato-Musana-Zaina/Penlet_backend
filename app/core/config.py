@@ -1,5 +1,6 @@
 # app/core/config.py 
 
+
 from app.config import settings
 
 # Core configuration
